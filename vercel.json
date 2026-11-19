@@ -2,7 +2,11 @@
   "rewrites": [
     {
       "source": "/awards",
-      "destination": "/IEYI2026_awards.html"
+      "destination": "/2026-ieyi/IEYI2026_awards.html"
+    },
+    {
+      "source": "/2026",
+      "destination": "/2026-ieyi/index.html"
     }
   ]
 }
