@@ -60,7 +60,7 @@ Vercel 自动部署（推送到 GitHub main 分支后生效）。详细步骤见
 
 ## 联系方式
 
-- **邮箱**：ieyi@itccc.org.cn
+- **联系表单**：https://shuju.itccc.org.cn/f/I77TUK
 - **主办方**：IEYI China Organizing Committee · ITCCC Innovative Education
 
 ## 版权信息
